@@ -15,7 +15,7 @@ Explain how the month went and what changed, from the posted books.
    - `list_documents` in the draft state dated in that month, because drafts aren't in the figures yet.
 3. If a tool refuses because of the person's role, leave that part out and say so in one line.
 
-Answer in the person's language:
+Answer in the language of the question:
 
 - One sentence with net sales, net profit and whether each went up or down.
 - A small table of sales, cost of goods, each large expense and net profit, for the two months side by side.

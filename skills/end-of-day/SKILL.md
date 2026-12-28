@@ -17,7 +17,7 @@ Give the owner the day on one screen, from Canaan's records.
    - `list_documents` in the draft state, for invoices and for bills.
 3. If a tool refuses because of the person's role, leave that part out and say so in one line.
 
-Answer in the person's language, in this order, and leave out a part with nothing in it:
+Answer in the language of the question, in this order, and leave out a part with nothing in it:
 
 - Net sales and the number of invoices, next to the day before.
 - Money in and money out, then what is in the cash boxes and the banks now.
