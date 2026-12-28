@@ -1,0 +1,23 @@
+{
+  "name": "canaan-erp",
+  "displayName": "Canaan ERP",
+  "version": "1.0.0",
+  "description": "Ask about your business in Canaan: sales, who owes you, cheques, stock and profit. Save supplier bills and invoices as drafts you check first.",
+  "author": {
+    "name": "Riyad Yahya",
+    "email": "hello@canaanhq.app",
+    "url": "https://canaanhq.app"
+  },
+  "homepage": "https://canaanhq.app/en/assistants",
+  "privacyPolicyUrl": "https://canaanhq.app/en/privacy",
+  "license": "MIT",
+  "keywords": [
+    "erp",
+    "accounting",
+    "invoices",
+    "stock",
+    "cheques",
+    "arabic",
+    "palestine"
+  ]
+}

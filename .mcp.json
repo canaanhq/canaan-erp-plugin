@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "canaan": {
+      "type": "http",
+      "url": "https://mcp.canaanhq.app/mcp"
+    }
+  }
+}
